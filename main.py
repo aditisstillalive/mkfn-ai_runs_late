@@ -19,7 +19,8 @@ Pick: 7 - real assistant limitation, ordinary commute, one reading.
 """
 import os
 
-TEXT = "Sorry I'm late: my map stops at my training cutoff, and they've built a roundabout since."
+# Pass 2: "ends" is crisper than "stops" and keeps the map/cutoff image single.
+TEXT = "Sorry I'm late: my map ends at my training cutoff, and they've built a roundabout since."
 LIMIT = 140
 
 
